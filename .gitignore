@@ -7,6 +7,7 @@ build/
 develop-eggs/
 dist/
 downloads/
+.ds_store
 eggs/
 .eggs/
 lib/

@@ -1,0 +1,4 @@
+[tools]
+bun = "latest"
+python = "3.12"
+uv = "latest"
